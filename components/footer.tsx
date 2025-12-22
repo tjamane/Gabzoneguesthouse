@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-lg font-bold mb-4">Harmony Guest House</h3>
+            <h3 className="text-lg font-bold mb-4">Gabzone Guest House</h3>
             <p className="text-white/80 text-sm">Your perfect getaway destination in Namibia</p>
           </div>
 
@@ -65,7 +65,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/20 pt-8 text-center text-sm text-white/80">
-          <p>&copy; {currentYear} Harmony Guest House. All rights reserved.</p>
+          <p>&copy; {currentYear} Gabzone Guest House. All rights reserved.</p>
         </div>
       </div>
     </footer>
